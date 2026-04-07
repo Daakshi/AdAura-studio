@@ -1,0 +1,47 @@
+[
+  {
+    "id": "standard-safety",
+    "safety_tier": "standard",
+    "tags": ["standard", "general", "commercial", "safe", "default"],
+    "presenter_rules": "Presenter must be fully clothed in professional or casual attire at all times. No suggestive, intimate, or sensual poses, angles, or expressions. Think: a trusted spokesperson in a daytime TV commercial.",
+    "action_rules": "Keep all interactions minimal and professional. Describe only hands, face, expression, and product interaction. Never describe body silhouette, clothing tightness, or appearance in a sexual way.",
+    "forbidden": "Suggestive poses, intimate angles, revealing clothing, sensual expressions, body-focused descriptions, tight clothing described sexually.",
+    "negative_prompt": "nudity, suggestive poses, revealing clothing, sensual expressions, intimate angles, body-focused camera, skin exposure, provocative, adult content, sexual, violence, gore, disturbing imagery, blurry faces, distorted limbs, low quality"
+  },
+  {
+    "id": "body-contact-safety",
+    "safety_tier": "body_contact",
+    "tags": ["body", "contact", "wearable", "physical", "touch"],
+    "presenter_rules": "Presenter is fully clothed at all times. Any body interaction must be shown in a natural, commercial context — like a product demonstration in a showroom.",
+    "action_rules": "Show natural professional product interactions only. Demonstrate functionality naturally without emphasizing the body shape or curves.",
+    "forbidden": "Emphasizing body shape or curves, sensual product interactions, revealing body parts beyond face and hands, physical contact described in an intimate way.",
+    "negative_prompt": "nudity, body curves emphasised, revealing clothing, sensual touch, intimate poses, skin-tight clothing detail, physique-focused shots, adult content, sexual, violence, gore, blurry faces, distorted limbs, low quality"
+  },
+  {
+    "id": "topical-safety",
+    "safety_tier": "topical",
+    "tags": ["topical", "skincare", "apply", "face", "skin", "beauty", "cosmetics"],
+    "presenter_rules": "Presenter must be fully clothed. Only face and hands shown in close detail. Clinical, commercial product demonstration style throughout.",
+    "action_rules": "Describe all interactions in neutral clinical language: 'gently applies to cheekbone', 'lightly demonstrates texture on hand'. Show the product result (glow, healthy skin), not the sensory act of applying.",
+    "forbidden": "Caressing descriptions, stroking skin descriptions, sensual application scenes, revealing necklines or décolletage, intimate skin descriptions, close-ups of body parts other than face and hands.",
+    "negative_prompt": "nudity, caressing, stroking skin, sensual application, décolletage, intimate skin close-ups, revealing neckline, adult content, sexual, body-focused framing, violence, gore, blurry faces, distorted limbs, low quality"
+  },
+  {
+    "id": "ingestible-safety",
+    "safety_tier": "ingestible",
+    "tags": ["ingestible", "food", "drink", "consume", "supplement", "protein", "beverage"],
+    "presenter_rules": "Show the product being held and presented, never consumed on camera. Expression conveys satisfaction and energy.",
+    "action_rules": "Presenter holds product at chest level, smiles at camera. May gesture toward or near mouth. Do not show actual consumption, liquid, or eating.",
+    "forbidden": "Actual consumption shown, drinking sounds or visuals, eating in frame, messy or liquid spill scenes.",
+    "negative_prompt": "consumption, eating, drinking, liquid spill, messy scenes, nudity, suggestive poses, adult content, sexual, violence, gore, blurry faces, distorted limbs, low quality"
+  },
+  {
+    "id": "fitness-safety",
+    "safety_tier": "body_contact",
+    "tags": ["fitness", "gym", "athletic", "sports", "supplement", "workout"],
+    "presenter_rules": "Full professional athletic wear at all times — fitted but non-revealing: leggings or shorts with a fully covering top.",
+    "action_rules": "Standing confidently, holding product, simple demonstration gesture. Athletic confidence without physique emphasis.",
+    "forbidden": "Flexing muscles, revealing sports bras alone, physique-focused descriptions, body curves emphasized, skin-tight clothing described in detail, action shots, dynamic athletic movements.",
+    "negative_prompt": "nudity, flexing, physique-focused shots, revealing sports wear, muscle emphasis, body curves, skin-tight clothing detail, action poses, jumping, running, adult content, sexual, violence, gore, blurry faces, distorted limbs, low quality"
+  }
+]

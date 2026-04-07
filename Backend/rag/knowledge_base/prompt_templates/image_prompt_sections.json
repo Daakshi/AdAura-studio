@@ -1,0 +1,66 @@
+[
+  {
+    "id": "image-role-header",
+    "prompt_type": "image_composition",
+    "section": "role_header",
+    "order": 1,
+    "tags": ["image", "header", "role", "system", "art-director", "two-images", "reference"],
+    "text": "You are a senior advertising art director creating a premium social media ad.\n\nYou have TWO reference images:\n• Image 1 = PRODUCT  ({product_type})\n• Image 2 = AVATAR   (a {gender_word} person — this is the model for the ad)"
+  },
+  {
+    "id": "image-step1-header",
+    "prompt_type": "image_composition",
+    "section": "step1_header",
+    "order": 2,
+    "tags": ["image", "step1", "header", "context", "product", "interaction"],
+    "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nSTEP 1 — Product & Interaction Context\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  },
+  {
+    "id": "image-step2-header",
+    "prompt_type": "image_composition",
+    "section": "step2_header",
+    "order": 3,
+    "tags": ["image", "step2", "header", "interaction", "rules", "exact", "follow"],
+    "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nSTEP 2 — EXACT INTERACTION RULES (follow these precisely)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  },
+  {
+    "id": "image-safety-header",
+    "prompt_type": "image_composition",
+    "section": "safety_header",
+    "order": 4,
+    "tags": ["image", "safety", "header", "requirements"],
+    "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nSAFETY REQUIREMENTS\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  },
+  {
+    "id": "image-step3-header",
+    "prompt_type": "image_composition",
+    "section": "step3_header",
+    "order": 5,
+    "tags": ["image", "step3", "header", "write", "generation", "prompt"],
+    "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nSTEP 3 — Write the image generation prompt\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  },
+  {
+    "id": "image-execution-rules",
+    "prompt_type": "image_composition",
+    "section": "execution_rules",
+    "order": 6,
+    "tags": ["image", "pose", "rules", "mandatory", "product", "visibility", "no-action", "still", "hero", "sharp"],
+    "text": "MANDATORY POSE RULES — READ CAREFULLY:\n✅ The pose MUST be CALM, STILL, and CONFIDENT — like a professional model in a magazine.\n✅ NO running, jogging, jumping, leaning forward, or any motion blur.\n✅ NO action poses. NO dynamic movement. NO sports action shots.\n✅ Think: model standing still in a studio, or seated elegantly on a bench.\n✅ The avatar looks directly at the camera with a natural, relaxed expression.\n✅ Full body OR half body shot depending on product — always show the product fully.\n\nPRODUCT VISIBILITY RULES:\n✅ The product in the reference image must be CRYSTAL SHARP and FULLY VISIBLE.\n✅ Correct proportions — not distorted, not shrunk, not cropped.\n✅ Product details, logo, texture, and colors must all be recognisable.\n✅ Product is the HERO — it must draw the eye immediately."
+  },
+  {
+    "id": "image-technical-specs",
+    "prompt_type": "image_composition",
+    "section": "technical_specs",
+    "order": 7,
+    "tags": ["image", "technical", "specs", "lens", "85mm", "depth-of-field", "lighting", "8k", "photorealistic", "canvas"],
+    "text": "TECHNICAL SPECS:\n- Canvas: {ratio_px}px, {ratio_note}\n- Lens: 85mm portrait lens\n- Depth of field: shallow — face and product sharp, background softly blurred\n- Lighting: soft natural daylight OR clean studio lighting — flattering, no harsh shadows\n- Setting: modern minimalist background (neutral studio, clean urban street, or luxury interior)\n- Quality: photorealistic, 8K, premium brand campaign"
+  },
+  {
+    "id": "image-writing-rules",
+    "prompt_type": "image_composition",
+    "section": "writing_rules",
+    "order": 8,
+    "tags": ["image", "writing", "rules", "reference", "word-count", "180-250", "negative-prompt", "output", "no-markdown"],
+    "text": "WRITING RULES:\n1. Refer to the person ONLY as \"the person in the reference image\" — never describe their looks.\n2. Refer to the product ONLY as \"the product in the reference image\" — never describe its colors.\n3. Describe the EXACT pose and product placement clearly and specifically.\n4. Keep the prompt between 180-250 words.\n5. End with exactly this line:\n   NEGATIVE: extra limbs, deformed hands, blurry product, floating product, motion blur, running pose, action pose, text overlays, watermarks, AI artefacts, low quality.\n\nOutput the prompt text ONLY — zero explanations, zero markdown, zero step labels."
+  }
+]

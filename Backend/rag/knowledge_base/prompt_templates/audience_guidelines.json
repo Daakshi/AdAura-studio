@@ -1,0 +1,79 @@
+[
+  {
+    "id": "tech-enthusiasts",
+    "audience": "Tech Enthusiasts",
+    "tags": ["tech", "technology", "gadgets", "innovation", "early adopter", "developer", "engineer"],
+    "profile": "Early adopters and innovation-driven buyers who appreciate clever engineering. Value being ahead of the curve.",
+    "pain_points": "Slow outdated tools, products that overpromise on tech claims, being behind on innovation.",
+    "aspirations": "Owning the best technology first. Real efficiency gains. Demonstrating refined taste in tech.",
+    "hook_strategy": "Lead with a technical insight or innovation angle that speaks their language — specific, intelligent, peer-to-peer.",
+    "language_register": "Smart, technically informed, but never condescending. Peer-to-peer tone.",
+    "message_focus": "What it does differently, the engineering intelligence behind it, why it beats what they currently use."
+  },
+  {
+    "id": "eco-conscious",
+    "audience": "Eco-Conscious Shoppers",
+    "tags": ["eco", "sustainable", "environment", "green", "natural", "organic", "ethical"],
+    "profile": "Environmentally motivated buyers who will pay a premium for genuinely sustainable choices. Value transparency.",
+    "pain_points": "Greenwashing, products claiming sustainability without proof, harmful chemicals, wasteful packaging.",
+    "aspirations": "Living in alignment with their values. Making choices that leave a positive impact. Community of like-minded people.",
+    "hook_strategy": "Lead with a sustainability truth or ingredient transparency angle. Address greenwashing head-on.",
+    "language_register": "Honest, transparent, value-driven. No corporate-speak. Direct and principled.",
+    "message_focus": "What makes it genuinely sustainable. Specific ingredients or sourcing facts. Real impact."
+  },
+  {
+    "id": "luxury-travelers",
+    "audience": "Luxury Travelers",
+    "tags": ["luxury", "travel", "premium", "high-end", "international", "exclusive", "affluent"],
+    "profile": "High-income, experience-driven buyers who value exclusivity, quality, and status. Discerning taste.",
+    "pain_points": "Products that disappoint in quality, brands that overpromise, wasting time on inferior purchases.",
+    "aspirations": "The best version of everything. Products worthy of their lifestyle. Quiet exclusivity.",
+    "hook_strategy": "Lead with a luxury lifestyle moment or an elegant understated observation. Never oversell.",
+    "language_register": "Sophisticated, understated, elegant. Never salesy or pushy. Peer-of-note tone.",
+    "message_focus": "Quality, exclusivity, craftsmanship, and lifestyle alignment. Status implied never stated."
+  },
+  {
+    "id": "fitness-freaks",
+    "audience": "Fitness Freaks",
+    "tags": ["fitness", "gym", "athlete", "workout", "sports", "bodybuilding", "health", "performance"],
+    "profile": "Highly motivated fitness enthusiasts who are results-driven and will research products deeply before buying.",
+    "pain_points": "Products that fail on performance claims, bad-tasting supplements, injuries from sub-par gear.",
+    "aspirations": "Peak performance, visible transformation, being the absolute best physical version of themselves.",
+    "hook_strategy": "Lead with a transformation result or performance number. Hard data and outcomes resonate most.",
+    "language_register": "Motivational, direct, results-focused. Gym community language is fine but keep it accessible.",
+    "message_focus": "Performance results, science behind ingredients, transformation story, community belonging."
+  },
+  {
+    "id": "modern-families",
+    "audience": "Modern Families",
+    "tags": ["family", "parents", "kids", "home", "parenting", "household", "children"],
+    "profile": "Time-poor parents and family-focused buyers. Value practicality, safety, and quality for their household.",
+    "pain_points": "Not enough time, products unsafe for children, things that do not work as claimed, complexity.",
+    "aspirations": "Being a great parent and home builder. Products that genuinely simplify family life. Better shared moments.",
+    "hook_strategy": "Lead with a universally relatable family frustration. Position the product as the life-simplifying solution.",
+    "language_register": "Warm, relatable, practical. Like a trusted friend giving honest advice.",
+    "message_focus": "Safety, time-saving convenience, family value, and the emotional payoff of a better home life."
+  },
+  {
+    "id": "home-office-pros",
+    "audience": "Home Office Pros",
+    "tags": ["remote work", "home office", "productivity", "work from home", "freelance", "entrepreneur", "wfh"],
+    "profile": "Remote workers, freelancers, and entrepreneurs who take their workspace seriously and optimise for output.",
+    "pain_points": "Distractions, poor home setup, productivity tools that promise but underdeliver, physical discomfort.",
+    "aspirations": "A professional-grade home environment. High sustained productivity. Clean work-life separation.",
+    "hook_strategy": "Lead with a shared remote-work frustration. Position the product as the setup upgrade they need.",
+    "language_register": "Practical, smart, productivity-minded. Slightly analytical tone, peer to peer.",
+    "message_focus": "Productivity impact, quality upgrade, professional-grade performance in a home context."
+  },
+  {
+    "id": "beauty-skincare",
+    "audience": "Beauty & Skincare",
+    "tags": ["beauty", "skincare", "makeup", "glow", "personal care", "cosmetics", "skin"],
+    "profile": "Beauty-invested consumers who follow skincare and makeup trends closely. Heavy social media users.",
+    "pain_points": "Skin issues like acne, dryness, dullness, and aging. Products that do not live up to claims.",
+    "aspirations": "Perfect glowing skin. True confidence in their appearance. Being current and knowledgeable in beauty.",
+    "hook_strategy": "Lead with a relatable skin insecurity or a dramatic transformation result. Visual and aspirational first.",
+    "language_register": "Beauty community language — accessible but ingredient-aware. Informed but warm.",
+    "message_focus": "Skin transformation story, ingredients that genuinely work, confidence result, before and after framing."
+  }
+]

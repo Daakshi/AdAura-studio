@@ -1,0 +1,28 @@
+[
+  {
+    "id": "instagram",
+    "platform": "instagram",
+    "tags": ["instagram", "reels", "ig", "social", "instagram reels"],
+    "format": "9:16 vertical, 1080x1920px",
+    "duration": "18-24 seconds",
+    "audience_behavior": "High scroll speed, visual-first decision making. First 1-2 seconds determine if viewer stays or scrolls past.",
+    "hook_style": "Ultra-visual and punchy. The opening must stop the scroll. Bold visual or strong spoken statement immediately.",
+    "cta_style": "Link in bio. Direct, fast. Action-forward language. Short and urgent.",
+    "aesthetic": "Premium lifestyle visual quality. Clean, editorial, aspirational.",
+    "voice_pacing": "Slightly faster pacing. Energy-first. Match Instagram-native content energy.",
+    "content_strategy": "Lead with visual wow factor and strong hook. Benefits through story. Clear link-in-bio CTA."
+  },
+  {
+    "id": "youtube",
+    "platform": "youtube",
+    "tags": ["youtube", "shorts", "yt", "youtube shorts"],
+    "format": "9:16 vertical, 1080x1920px, YouTube Shorts",
+    "duration": "18-24 seconds",
+    "audience_behavior": "Slightly higher tolerance for information depth. Viewers are in a discovery mindset. Educational content plays well.",
+    "hook_style": "Strong question or value promise in the opening. Can lean slightly more educational or informative.",
+    "cta_style": "May use 'check description' or 'link below'. Subscribe angle can work. Slightly more measured.",
+    "aesthetic": "Clear, trustworthy, high production value. YouTube Shorts audience expects clarity.",
+    "voice_pacing": "Slightly more measured pacing. Clarity-first. Slightly slower than Instagram.",
+    "content_strategy": "Hook with clear value promise. Benefits with educational framing. CTA to link or subscribe."
+  }
+]

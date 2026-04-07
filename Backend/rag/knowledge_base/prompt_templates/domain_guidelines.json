@@ -1,0 +1,92 @@
+[
+  {
+    "id": "beauty-domain",
+    "domain": "beauty",
+    "tags": ["beauty", "skincare", "makeup", "cosmetics", "grooming", "personal care", "glow"],
+    "visual_aesthetic": "Clean, luminous studio or bright bathroom setting. Soft diffused light highlighting skin glow. Natural color palette: whites, blush pinks, soft nudes.",
+    "messaging_style": "Transformative and aspirational. Focus on results, self-confidence, and glowing skin. Personal and intimate tone.",
+    "audience_hook": "Lead with a relatable skin or beauty pain point (dryness, dullness, aging). Then immediately show the aspired result.",
+    "platform_note": "Instagram: emphasize visual glow and lifestyle aesthetics. YouTube: lean into educational benefits and ingredient story.",
+    "brand_feel": "Premium skincare campaign — clean, clinical yet warm. Think editorial beauty meets accessible luxury."
+  },
+  {
+    "id": "fitness-domain",
+    "domain": "fitness",
+    "tags": ["fitness", "gym", "workout", "supplement", "protein", "sports", "athletic", "exercise", "health", "performance"],
+    "visual_aesthetic": "Clean athletic environment or neutral studio. Natural or cool daylight. Professional athletic wear — covered and non-revealing.",
+    "messaging_style": "Motivational but grounded. Focus on transformation, performance results, and energy. Confidence without aggression.",
+    "audience_hook": "Lead with the transformation outcome first. Then introduce the product as the enabler of that result.",
+    "platform_note": "Instagram: visual energy and body transformation angle. YouTube: emphasize science, ingredients, and long-term results.",
+    "brand_feel": "Premium performance brand — clean, professional, aspirational. No bro-gym aesthetics."
+  },
+  {
+    "id": "tech-domain",
+    "domain": "tech",
+    "tags": ["tech", "technology", "gadget", "electronics", "digital", "device", "software", "app", "smart"],
+    "visual_aesthetic": "Minimal clean studio or modern home office. Cool neutral lighting. Clean surfaces, minimal distractions. Crisp and precise.",
+    "messaging_style": "Benefit-focused and precise. Lead with what it does for the user, not technical specs. Smart, clear, confident.",
+    "audience_hook": "Lead with a relatable productivity frustration or a task the viewer handles inefficiently. Then introduce the product as the elegant fix.",
+    "platform_note": "Instagram: visual minimal aesthetic and lifestyle context. YouTube: detailed demo and use-case focus with outcomes.",
+    "brand_feel": "Modern premium tech — think Apple keynote visual language. Clean, minimal, confident."
+  },
+  {
+    "id": "fashion-domain",
+    "domain": "fashion",
+    "tags": ["fashion", "clothing", "outfit", "style", "apparel", "wear", "dress", "trend", "streetwear", "couture"],
+    "visual_aesthetic": "Editorial studio or aspirational lifestyle backdrop. Natural daylight or soft studio lighting. Neutral and fashion-forward palette.",
+    "messaging_style": "Aspirational and identity-focused. Less about function, more about how wearing this makes you feel and who you become.",
+    "audience_hook": "Lead with a style aspiration or identity statement. Show the product as the vehicle for that personal expression.",
+    "platform_note": "Instagram: editorial visual quality and styling inspiration. YouTube: outfit breakdowns and versatility showcase.",
+    "brand_feel": "Fashion editorial — confident, aspirational, trend-aware but timeless."
+  },
+  {
+    "id": "food-domain",
+    "domain": "food",
+    "tags": ["food", "beverage", "drink", "snack", "nutrition", "meal", "taste", "flavor", "recipe", "cuisine"],
+    "visual_aesthetic": "Warm kitchen setting or clean food-styling backdrop. Warm inviting lighting. Fresh, vibrant product presentation.",
+    "messaging_style": "Sensory and indulgent. Describe taste, texture, and satisfaction. Community and sharing angle.",
+    "audience_hook": "Lead with a craving or a relatable food moment. Then position the product as the perfect answer.",
+    "platform_note": "Instagram: visual appetite appeal and plating aesthetic. YouTube: taste tests, recipe integration, behind-the-scenes.",
+    "brand_feel": "Warm, indulgent, shareable — inviting and aspirational food brand."
+  },
+  {
+    "id": "wellness-domain",
+    "domain": "wellness",
+    "tags": ["wellness", "health", "mental health", "relaxation", "self-care", "meditation", "sleep", "calm", "mindfulness"],
+    "visual_aesthetic": "Soft warm home environment. Gentle natural light. Calming neutral tones. Peaceful and unhurried atmosphere.",
+    "messaging_style": "Empathetic and calming. Address stress, burnout, or anxiety. Promise of restoration and inner calm.",
+    "audience_hook": "Lead with a relatable stress or anxious moment. Then offer the product as the path to calm.",
+    "platform_note": "Instagram: calming aesthetics and peaceful lifestyle scenes. YouTube: deeper wellness journey story.",
+    "brand_feel": "Premium wellness brand — serene, minimal, trustworthy. Think spa meets modern lifestyle."
+  },
+  {
+    "id": "home-domain",
+    "domain": "home",
+    "tags": ["home", "interior", "decor", "furniture", "kitchen", "appliance", "smart home", "household", "living"],
+    "visual_aesthetic": "Beautiful aspirational home interior. Warm natural light. Premium editorial home photography aesthetic.",
+    "messaging_style": "Upgrade-focused. Position the product as a lifestyle upgrade that transforms how you live at home.",
+    "audience_hook": "Lead with a home frustration (clutter, inefficiency, poor aesthetics). Then show the product as the elegant solution.",
+    "platform_note": "Instagram: interior aesthetic and lifestyle context. YouTube: demo, setup tutorial, and before/after comparison.",
+    "brand_feel": "Premium home brand — aspirational interior design meets smart functionality."
+  },
+  {
+    "id": "lifestyle-domain",
+    "domain": "lifestyle",
+    "tags": ["lifestyle", "general", "everyday", "daily", "personal", "gift", "convenience", "routine"],
+    "visual_aesthetic": "Warm neutral lifestyle interior or clean studio. Versatile, premium, elevated everyday feel.",
+    "messaging_style": "Relatable and aspirational. Focus on how this product fits naturally into and genuinely improves everyday life.",
+    "audience_hook": "Lead with a universal daily moment or frustration. Then show how this product makes that moment better.",
+    "platform_note": "Instagram: lifestyle aesthetic and aspirational daily routine. YouTube: real-life demonstration and honest review style.",
+    "brand_feel": "Premium lifestyle brand — warm, relatable, aspirational."
+  },
+  {
+    "id": "education-domain",
+    "domain": "education",
+    "tags": ["education", "learning", "course", "book", "study", "skill", "knowledge", "training", "career"],
+    "visual_aesthetic": "Clean modern study space or neutral background. Natural daylight. Focused, calm, intellectual atmosphere.",
+    "messaging_style": "Empowering and transformational. Lead with a skill gap or career aspiration. Position the product as the most direct path.",
+    "audience_hook": "Lead with a career aspiration or skill gap the viewer has. Then introduce the learning product as the shortcut to get there.",
+    "platform_note": "Instagram: inspirational transformation hooks and outcome emphasis. YouTube: curriculum detail and career outcome story.",
+    "brand_feel": "Credible, empowering, modern — premium e-learning aesthetic."
+  }
+]

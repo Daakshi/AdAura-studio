@@ -1,0 +1,61 @@
+[
+  {
+    "id": "global-visual-dna",
+    "scene": "global",
+    "tags": ["global", "dna", "visual", "palette", "consistency", "aesthetic", "all-scenes"],
+    "model_consistency": "Same model, same outfit across all 3 clips — consistent appearance throughout.",
+    "palette": "Warm neutral — cream, beige, ivory, soft warm grey, off-white.",
+    "lighting": "Soft diffused natural light or soft studio key light — flattering, no harsh shadows.",
+    "aesthetic": "Calm, premium, editorial — luxury lifestyle brand feel.",
+    "prohibited": "NO running, jumping, fast movement, dramatic camera moves, shaky cam, hard rim lights, action poses.",
+    "full_text": "Global Visual DNA — enforced across all 3 clips: Model and outfit are consistent throughout. Palette: warm neutral — cream, beige, ivory, soft warm grey, off-white. Lighting: soft diffused natural or soft studio key light — flattering, no harsh shadows. Aesthetic: calm, premium, editorial — luxury lifestyle brand feel. FORBIDDEN across all clips: running, jumping, fast movement, dramatic camera moves, shaky cam, hard rim lights, action poses."
+  },
+  {
+    "id": "hook-scene",
+    "scene": "hook",
+    "scene_number": 1,
+    "scene_type": "HOOK",
+    "clip_total": "~8 seconds",
+    "dialogue_seconds": 5,
+    "silence_seconds": 3,
+    "tags": ["hook", "scene1", "opening", "studio", "neutral", "tension"],
+    "environment": "Minimal clean studio. Pure white or very light neutral seamless background, no props, large empty negative space around the model. Feels controlled, stark, and premium — like a high-fashion editorial.",
+    "lighting": "Soft cool-neutral studio key light from front-left at 45 degrees. Very slight natural shadow falls on the right side of the face for subtle depth. Clean and crisp but not harsh. No coloured gels. No dramatic rim lights.",
+    "framing": "Static tight medium shot, 50mm lens, shallow depth of field. Model fills approximately 60 percent of the frame. Camera does not move at all — the complete stillness creates tension and intimacy.",
+    "model_state": "Model begins with gaze dropped slightly downward. As the hook line starts, they slowly raise their eyes until looking directly into the lens — one eyebrow very slightly raised, a composed half-smile. Posture is upright, shoulders relaxed. Looks like someone who knows something the viewer does not.",
+    "product_role": "Product is present and visible but not the hero yet — establishing elegance and premium quality. It appears naturally as part of the model's appearance or setting.",
+    "silence_action": "Clip opens with 0.5 seconds of pure silence — model is completely still, eyes slightly downcast, composing herself. This breathing room lets the viewer settle before the dialogue begins. After the 5 seconds of dialogue ends, the model holds direct, confident eye contact with the camera for 2 full seconds — completely still, no expression change, just a calm knowing look that lets the words land. Final 0.5 seconds: a very subtle exhale, lips softly close — a natural, unhurried ending that does not feel cut off."
+  },
+  {
+    "id": "body-scene",
+    "scene": "body",
+    "scene_number": 2,
+    "scene_type": "BODY",
+    "clip_total": "~8 seconds",
+    "dialogue_seconds": 7,
+    "silence_seconds": 1,
+    "tags": ["body", "scene2", "lifestyle", "interior", "warm", "conversational"],
+    "environment": "Soft lifestyle interior — a bright airy room with a large window on the left side. Warm natural light floods in. Neutral furnishings: a cream-coloured sofa or chair, light warm wood floor, minimal decor. Background is softly blurred. Feels like a real aspirational home — warm, lived-in, elegant.",
+    "lighting": "Warm natural window light from the left — noticeably warmer and softer than Scene 1. Soft fill light from the right prevents deep shadows. Golden and flattering. This warmth signals a shift from intrigue to openness.",
+    "framing": "Wider medium shot, 35mm lens, model and warm environment both visible. Camera starts completely static then makes one extremely slow, gentle push-in over the full 8 seconds — arriving at a medium close-up by the end. This subtle movement creates the feeling of leaning in to listen to a friend.",
+    "model_state": "Model is seated, relaxed posture. They speak naturally and conversationally — this feels like talking to a close friend, not presenting to a camera. They use gentle open-palm hand gestures to emphasise key points. Expressions are warm, genuine, and enthusiastic without being exaggerated.",
+    "product_role": "Product is fully visible and clearly present. At one natural moment, the model gently touches or interacts with the product, drawing attention to its texture and craftsmanship.",
+    "silence_action": "Clip opens with 0.5 seconds of silence — model is seated, relaxed, a soft natural smile already forming before they begin speaking. After the 7 seconds of dialogue ends, they complete their final gesture and settle their hands gently. Final 0.5 seconds: they hold a warm open smile — unhurried, like they have just shared something they genuinely love."
+  },
+  {
+    "id": "cta-scene",
+    "scene": "cta",
+    "scene_number": 3,
+    "scene_type": "CTA",
+    "clip_total": "~8 seconds",
+    "dialogue_seconds": 6,
+    "silence_seconds": 2,
+    "tags": ["cta", "scene3", "close-up", "intimate", "golden", "personal"],
+    "environment": "Same warm lifestyle room as Scene 2 but the background is now much more blurred — the world has narrowed to just the model and their face. The intimacy level has increased significantly. Feels private and personal.",
+    "lighting": "Warmest and most golden of all three scenes — almost a soft golden hour feel. Very flattering and intimate. Slightly lower key than Scene 2. The warmth signals trust, closeness, and a genuine personal recommendation.",
+    "framing": "Medium close-up, 85mm lens, very shallow depth of field — face and upper body fill the frame warmly. Camera is completely static. The closeness and stillness feel like a direct personal conversation. This is the most intimate framing of the three scenes.",
+    "model_state": "Model faces camera directly, completely relaxed, shoulders soft. They deliver the CTA with a warm, genuine smile — like personally recommending this to someone they care about. Not pushy. Not performative. Real and trustworthy. After finishing they hold the smile naturally.",
+    "product_role": "Product is worn or held throughout but focus is entirely on the model's face and direct connection with the viewer during the dialogue. After dialogue ends, the camera reveals a tight close-up of the product — the closing beauty money shot.",
+    "silence_action": "Clip opens with 0.5 seconds of silence — model faces camera directly, warm and composed, a gentle breath before they speak. After the 6 seconds of CTA dialogue ends, they hold a genuine warm smile at camera for 0.5 seconds. Then camera gently tilts down to a tight close-up of the product — the final beauty money shot. Product sits sharp and lustrous in soft warm light for 1 second before a very gentle fade to end the clip."
+  }
+]

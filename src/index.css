@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Pure Minimalist Palette (Award-Winning High-Contrast Light Mode) */
+    --color-bg: #fdfdff;
+    --color-surface-solid: #ffffff;
+    --color-surface-glass: rgba(255, 255, 255, 0.75);
+    
+    --brand-purple: #a594f9;
+    --brand-blue: #73c2fb;
+    --brand-pink: #ff9aa2;
+    --accent-indigo: #6366f1;
+    
+    /* Visibility-focused typography */
+    --text-primary: #1e1b4b; /* Ultra-deep navy for clear visibility */
+    --text-secondary: #334155; /* Darker slate for body presence */
+    --text-muted: #64748b; /* Stronger muted tone */
+    
+    --border-soft: rgba(226, 232, 240, 0.8);
+    --border-brand: rgba(165, 148, 249, 0.3);
+    
+    --shadow-sm: 0 2px 4px rgba(30, 27, 75, 0.02);
+    --shadow-md: 0 10px 25px -5px rgba(30, 27, 75, 0.05), 0 8px 10px -6px rgba(30, 27, 75, 0.05);
+    --shadow-lg: 0 20px 50px -12px rgba(30, 27, 75, 0.1);
+  }
+
+  body {
+    background: var(--color-bg);
+    color: var(--text-primary);
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4 {
+    color: var(--text-primary);
+    font-family: 'Outfit', sans-serif;
+    font-weight: 900;
+    letter-spacing: -0.05em;
+  }
+
+  /* Custom selection color */
+  ::selection {
+    background: rgba(165, 148, 249, 0.2);
+    color: var(--brand-purple);
+  }
+}
+
+@layer components {
+  /* Bento-Style Cards (Award Winning UX) */
+  .bento-card {
+    background: var(--color-surface-solid);
+    border: 1px solid var(--border-soft);
+    border-radius: 2.5rem;
+    padding: 2.5rem;
+    box-shadow: var(--shadow-md);
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .bento-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--border-brand);
+  }
+
+  /* Editorial Input System */
+  .editorial-input {
+    width: 100%;
+    background: #f8fafc;
+    border: 1.5px solid transparent;
+    border-radius: 1.5rem;
+    padding: 1.25rem 1.75rem;
+    color: var(--text-primary);
+    font-weight: 500;
+    transition: all 0.3s ease;
+  }
+
+  .editorial-input:focus {
+    background: white;
+    border-color: var(--brand-purple);
+    box-shadow: 0 0 0 4px rgba(165, 148, 249, 0.1);
+    outline: none;
+  }
+
+  /* Glassmorphism 2.0 (High Visibility) */
+  .glass-studio {
+    background: var(--color-surface-glass);
+    backdrop-filter: blur(24px) saturate(160%);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: var(--shadow-md);
+  }
+
+  /* Designer Button */
+  .btn-expert {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    background: var(--text-primary);
+    color: white;
+    padding: 1.25rem 2.5rem;
+    border-radius: 100px;
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: 0.02em;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 10px 20px rgba(30, 27, 75, 0.15);
+  }
+
+  .btn-expert:hover {
+    transform: scale(1.05) translateY(-2px);
+    background: #2d2a6b;
+    box-shadow: 0 15px 30px rgba(30, 27, 75, 0.2);
+  }
+
+  /* Animated Subtle Background Blurs */
+  .aura-blur {
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: 0.12;
+    pointer-events: none;
+    position: fixed;
+    z-index: -1;
+    animation: aura-float 20s infinite alternate ease-in-out;
+  }
+
+  @keyframes aura-float {
+    0% { transform: translate(0, 0) scale(1); }
+    100% { transform: translate(50px, 100px) scale(1.2); }
+  }
+}

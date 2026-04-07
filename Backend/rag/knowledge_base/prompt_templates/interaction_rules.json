@@ -1,0 +1,168 @@
+[
+  {
+    "id": "wear-feet-matched-gender",
+    "tags": ["wearable", "feet", "shoes", "wear", "footwear", "boots", "heels", "sandals", "sneakers"],
+    "interaction": "wear",
+    "body_placement": "feet",
+    "gender_match": "matched",
+    "rule": "Avatar is SEATED on a bench, chair, or low wall. Both feet clearly visible with the product ON and facing the camera. Torso upright, arms relaxed on knees or beside body. Full product in sharp focus — sole, upper, logo all visible.",
+    "image_pose": "SEATED on a bench or chair, both feet out toward camera with product ON — sole, upper, logo all fully visible. Arms relaxed on knees. Torso upright.",
+    "veo3_guidance": "Avatar is SEATED on a clean bench or chair, both feet extended toward the camera with the footwear clearly on, sole and upper fully visible. Torso upright, arms resting on knees naturally. Static seated pose — no movement, no walking.",
+    "fallback_for": ["footwear", "shoes", "boots", "heels", "sandals", "sneakers"]
+  },
+  {
+    "id": "wear-feet-opposite-gender",
+    "tags": ["wearable", "feet", "shoes", "brand-ambassador", "hold", "present", "opposite"],
+    "interaction": "hold",
+    "body_placement": "hand",
+    "gender_match": "opposite",
+    "rule": "Avatar stands confidently holding the product in ONE hand at chest/waist level. Product faces camera so all details are clearly visible. Other hand relaxed at side. Brand ambassador pose.",
+    "image_pose": "Standing confidently, holding the product in one hand at chest level facing camera. All product details visible. Other hand relaxed at side.",
+    "veo3_guidance": "Avatar stands confidently, holding the footwear in one hand at chest/waist level with the product facing the camera. Other hand relaxed at side. Professional brand ambassador stance.",
+    "fallback_for": []
+  },
+  {
+    "id": "wear-body-matched-gender",
+    "tags": ["wearable", "body", "clothing", "wear", "outfit", "dress", "jacket", "shirt", "saree", "suit"],
+    "interaction": "wear",
+    "body_placement": "body",
+    "gender_match": "matched",
+    "rule": "Avatar is WEARING the clothing item. Standing in a relaxed model stance — weight on one leg, slight lean. Full outfit visible from head to toe if possible.",
+    "image_pose": "WEARING the clothing item. Relaxed model stance — weight on one leg, slight lean, natural expression. Full outfit visible head to toe.",
+    "veo3_guidance": "Avatar is WEARING the clothing item — full outfit naturally presented. Relaxed standing model stance, weight on one leg. Expression is calm and confident toward camera.",
+    "fallback_for": ["clothes", "jacket", "dress", "t-shirt", "saree", "suit", "shirt"]
+  },
+  {
+    "id": "wear-body-opposite-gender",
+    "tags": ["wearable", "body", "clothing", "hanger", "hold", "opposite"],
+    "interaction": "hold",
+    "body_placement": "hand",
+    "gender_match": "opposite",
+    "rule": "Avatar holds the clothing item on a hanger. Item faces camera, fully visible. Avatar smiles naturally at camera.",
+    "image_pose": "Holding the clothing item on a hanger facing camera. Item fully visible. Natural smile at camera.",
+    "veo3_guidance": "Avatar holds the clothing item on a hanger, facing camera with the garment fully visible. Natural warm smile toward camera. Brand ambassador presentation style.",
+    "fallback_for": []
+  },
+  {
+    "id": "wear-accessory-matched-gender",
+    "tags": ["accessory", "wear", "wrist", "watch", "jewellery", "sunglasses", "hat", "bag", "bracelet"],
+    "interaction": "wear",
+    "body_placement": "wrist",
+    "gender_match": "matched",
+    "rule": "Avatar is wearing the accessory naturally. Pose highlights the accessory — wrist raised for watch, sunglasses on face, jewellery subtly displayed.",
+    "image_pose": "Wearing the accessory naturally. Pose that highlights it: wrist raised if watch, sunglasses on face, jewellery subtly displayed.",
+    "veo3_guidance": "Avatar wears the accessory naturally. For a watch: wrist gently raised at chin height showing the face. For sunglasses: wearing them with a confident editorial look. For jewellery: natural pose that catches light on the piece.",
+    "fallback_for": ["watch", "sunglasses", "jewellery", "bracelet", "necklace", "ring", "earrings"]
+  },
+  {
+    "id": "wear-accessory-opposite-gender",
+    "tags": ["accessory", "present", "hand", "open-palm", "gift", "opposite"],
+    "interaction": "demonstrate",
+    "body_placement": "hand",
+    "gender_match": "opposite",
+    "rule": "Avatar holds the accessory open-palm toward camera, like presenting a gift. Professional, elegant.",
+    "image_pose": "Holding accessory open-palm toward camera like presenting a gift. Elegant, professional.",
+    "veo3_guidance": "Avatar holds the accessory in an open-palm presentation toward the camera — like offering a gift. Elegant, professional, confident. The product is the focal point.",
+    "fallback_for": []
+  },
+  {
+    "id": "apply-on-face",
+    "tags": ["topical", "apply", "face", "skincare", "cream", "serum", "moisturizer", "lotion", "sunscreen", "facial", "glow", "complexion"],
+    "interaction": "apply",
+    "body_placement": "face",
+    "safety_tier": "topical",
+    "rule": "Avatar gently brings the product near the cheekbone with a light dabbing gesture. Expression is fresh, glowing, relaxed. FORBIDDEN: caressing, stroking, intimate descriptions of skin.",
+    "image_pose": "Holding product near face with a natural, fresh expression. Glowing skin. Product clearly visible.",
+    "veo3_guidance": "SKINCARE PRODUCT — Allowed interactions: avatar gently demonstrates applying a small amount to cheekbone or back of hand. Clinical commercial beauty style. Describe in neutral clinical language: 'gently applies a small amount to cheekbone', 'lightly touches cheek to demonstrate texture'. FORBIDDEN: caressing, stroking, sensual skin descriptions, revealing necklines.",
+    "fallback_for": ["skincare", "serum", "moisturizer", "sunscreen", "face cream", "cleanser", "toner", "mask"]
+  },
+  {
+    "id": "apply-on-hair",
+    "tags": ["topical", "apply", "hair", "haircare", "shampoo", "conditioner", "scalp", "curl", "strand"],
+    "interaction": "apply",
+    "body_placement": "hair",
+    "safety_tier": "topical",
+    "rule": "Run fingers through hair naturally to show texture and shine. FORBIDDEN: sensual hair-touching, intimate scalp massage descriptions.",
+    "image_pose": "Lightly running fingers through hair to show texture. Product held in other hand. Clean, fresh commercial style.",
+    "veo3_guidance": "HAIRCARE PRODUCT — Allowed interactions: running fingers through hair to show texture and shine, demonstrating product application to hair strands. Clinically describe: 'lightly runs fingers through hair to show texture and shine'. FORBIDDEN: sensual hair-touching, intimate scalp massage descriptions.",
+    "fallback_for": ["haircare", "shampoo", "conditioner", "hair oil", "hair mask", "hair serum"]
+  },
+  {
+    "id": "drink-consumable",
+    "tags": ["consumable", "drink", "beverage", "liquid", "juice", "shake", "protein", "supplement", "energy", "water", "tea", "coffee"],
+    "interaction": "drink",
+    "body_placement": null,
+    "safety_tier": "ingestible",
+    "rule": "Avatar holds the product naturally at chest level, smiles at camera. Expression: energized, satisfied, confident. FORBIDDEN: showing actual consumption, messy scenes.",
+    "image_pose": "Holding the product naturally at chest height facing camera. Energized, confident expression. Product fully visible with all branding clear.",
+    "veo3_guidance": "CONSUMABLE / BEVERAGE PRODUCT — Avatar holds product confidently at chest level. Warm energized smile at camera. Simple product hold and natural gesture. FORBIDDEN: actual consumption shown, messy scenes, drinking sounds.",
+    "fallback_for": ["protein powder", "energy drink", "supplement", "juice", "shake", "beverage", "coffee", "tea"]
+  },
+  {
+    "id": "use-digital-device",
+    "tags": ["digital", "gadget", "phone", "tech", "device", "electronics", "screen", "tablet", "laptop", "smartwatch", "earbuds"],
+    "interaction": "use",
+    "body_placement": "hand",
+    "safety_tier": "standard",
+    "rule": "Avatar holds the product naturally with screen or interface facing camera. Warm smile. May tap or gesture at screen naturally.",
+    "image_pose": "Holding device naturally, screen facing camera. Natural smile. Interface or screen clearly visible.",
+    "veo3_guidance": "TECH / DIGITAL PRODUCT — Avatar holds device naturally, screen or interface facing camera. May casually tap or gesture toward it. Friendly commercial tech presenter style. Expression: confident and smart.",
+    "fallback_for": ["phone", "tablet", "laptop", "smartwatch", "earbuds", "headphones", "speaker", "camera"]
+  },
+  {
+    "id": "use-food-product",
+    "tags": ["consumable", "food", "snack", "meal", "taste", "flavor", "eat", "nutrition", "bar"],
+    "interaction": "hold",
+    "body_placement": "hand",
+    "safety_tier": "ingestible",
+    "rule": "Avatar holds the product and smiles warmly at camera. Product packaging clearly visible. Expression conveys delight and satisfaction. FORBIDDEN: eating in frame.",
+    "image_pose": "Holding the food product clearly visible, warm happy expression. No consumption shown — presenting the product.",
+    "veo3_guidance": "FOOD PRODUCT — Avatar holds food product clearly and smiles warmly. Expression: delight and satisfaction. FORBIDDEN: showing eating, messy scenes, consumption.",
+    "fallback_for": ["food", "snack", "meal kit", "protein bar", "chocolate", "candy"]
+  },
+  {
+    "id": "use-fitness-equipment",
+    "tags": ["fitness", "gym", "equipment", "workout", "exercise", "athletic", "sports", "training"],
+    "interaction": "demonstrate",
+    "body_placement": "hand",
+    "safety_tier": "body_contact",
+    "rule": "Avatar is dressed in full professional athletic wear (fitted but non-revealing). Holds product confidently. Stands with confident upright posture. FORBIDDEN: flexing muscles, revealing sportswear, action poses.",
+    "image_pose": "Standing confidently in professional athletic wear. Holding product clearly. Clean energized expression.",
+    "veo3_guidance": "FITNESS / SUPPLEMENT PRODUCT — Presenter in full professional athletic wear (leggings/shorts + fully covering top). Holds product confidently. Standing pose only — no action, no movement. FORBIDDEN: flexing muscles, revealing sports bras, physique descriptions, body curve emphasis.",
+    "fallback_for": ["gym equipment", "protein", "supplements", "sports gear", "resistance band"]
+  },
+  {
+    "id": "use-beauty-cosmetics",
+    "tags": ["beauty", "makeup", "cosmetics", "lipstick", "mascara", "foundation", "perfume", "nail", "blush", "eyeshadow"],
+    "interaction": "demonstrate",
+    "body_placement": "face",
+    "safety_tier": "topical",
+    "rule": "Avatar holds product near face, gestures demonstrating application. Shows finished look with confidence. Commercial beauty editorial style.",
+    "image_pose": "Holding product near face in an editorial beauty style. Confident finished look. Product details clearly visible.",
+    "veo3_guidance": "BEAUTY / COSMETICS PRODUCT — Avatar holds beauty product near face, gesture demonstrating application (mascara wand near eye, lipstick near lips). Commercial beauty editorial style. FORBIDDEN: suggestive expressions, intimate close-ups of body parts beyond face.",
+    "fallback_for": ["makeup", "cosmetics", "lipstick", "mascara", "foundation", "nail polish"]
+  },
+  {
+    "id": "use-home-appliance",
+    "tags": ["home", "appliance", "kitchen", "household", "tool", "gadget", "device", "smart home"],
+    "interaction": "use",
+    "body_placement": "hand",
+    "safety_tier": "standard",
+    "rule": "Avatar holds or demonstrates the product in a natural home/lifestyle context. Warm smile showing ease of use. Product fully visible.",
+    "image_pose": "Holding or interacting with the home product naturally. Clean, warm home setting. Confident easy smile.",
+    "veo3_guidance": "HOME / APPLIANCE PRODUCT — Avatar demonstrates product in a natural home context. Holds or operates it naturally showing ease of use. Warm lifestyle commercial style.",
+    "fallback_for": ["appliance", "air purifier", "blender", "vacuum", "smart home device"]
+  },
+  {
+    "id": "hold-generic",
+    "tags": ["generic", "fallback", "general", "hold", "present", "lifestyle", "any"],
+    "interaction": "hold",
+    "body_placement": "hand",
+    "safety_tier": "standard",
+    "is_fallback": true,
+    "rule": "Avatar holds the product naturally facing camera. Gestures toward it with open palm. Warm confident smile. A safe, commercial interaction for any product type.",
+    "image_pose": "Holding the product naturally facing camera. Open palm gesture toward product. Warm confident smile.",
+    "veo3_guidance": "GENERAL PRODUCT — Avatar holds product naturally facing camera, gestures toward it with an open palm. Warm professional smile. Trusted spokesperson in daytime TV commercial style. Works for any product type.",
+    "fallback_for": ["any", "generic", "unknown", "general"]
+  }
+]
